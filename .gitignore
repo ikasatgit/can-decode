@@ -1,0 +1,10 @@
+.env
+
+.venv
+.idea
+clickhouse-config/
+clickhouse-data/
+grafana-data/
+data/input/*
+!data/input/.gitkeep
+txt/

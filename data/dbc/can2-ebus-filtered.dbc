@@ -1,0 +1,568 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMU CGW VCU
+
+
+BO_ 2552637427 B2V_BMSValue4: 8 BMU
+ SG_ B2V_CurrCT3 : 48|16@1+ (0.1,-3200) [-3200|3353.5] "A" Vector__XXX
+ SG_ B2V_CurrCT2 : 32|16@1+ (0.1,-3200) [-3200|3353.5] "A" Vector__XXX
+ SG_ B2V_HVB : 0|16@1+ (0.1,0) [0|6553.5] "V"  VCU
+
+BO_ 2417371123 B2V_CellT: 8 BMU
+ SG_ B2V_MinCellT : 24|8@1+ (1,-40) [-40|215] "C"  VCU
+ SG_ B2V_MaxCellT : 0|8@1+ (1,-40) [-40|215] "C"  VCU
+
+BO_ 2417108979 B2V_CellV: 8 BMU
+ SG_ B2V_MinCellV : 32|16@1+ (0.001,0) [0|65.535] "V"  VCU
+ SG_ B2V_MaxCellV : 0|16@1+ (0.001,0) [0|65.535] "V"  VCU
+
+BO_ 2348820467 B2V_BMSCmd: 8 BMU
+ SG_ B2V_stringI3 : 20|12@1+ (1,-2000) [-2000|2095] "A"  VCU
+ SG_ B2V_stringI2 : 8|12@1+ (1,-2000) [-2000|2095] "A"  VCU
+
+BO_ 2552375283 B2V_BMSValue3: 8 BMU
+ SG_ B2V_CurrCT1 : 32|16@1+ (0.1,-3200) [-3200|3353.5] "A" Vector__XXX
+ SG_ B2V_TotalI : 16|16@1+ (0.1,-3200) [-3200|3353.5] "A" Vector__XXX
+
+BO_ 2552309747 B2V_BMSValue2: 8 BMU
+ SG_ B2V_SOH : 48|8@1+ (1,0) [0|100] "%"  VCU
+
+BO_ 2566857185 Stopped_session: 8 VCU
+ SG_ AbortedSessionMileage : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AbortedSessionDaily : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AbortedSessionsGeneral : 32|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 2566855137 Succesful_session: 8 VCU
+ SG_ SuccessSessionMileage : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SuccessSessionDaily : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SuccessSessionsGeneral : 32|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 2566856929 Unsuccess_Charging: 8 VCU
+ SG_ UnsuccessfulSessionsDaily : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ UnsuccessfulSessionMileage : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ UnsuccessSessionsGeneral : 32|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 2566842094 TD: 8 CGW
+ SG_ LocalHourOffset : 56|8@1+ (1,-125) [-23|23] "h" Vector__XXX
+ SG_ LocalMinuteOffset : 48|8@1+ (1,-125) [-59|59] "min" Vector__XXX
+ SG_ Year : 40|8@1+ (1,1985) [1985|2235] "years" Vector__XXX
+ SG_ Day : 32|8@1+ (0.25,0) [0.25|31.75] "days" Vector__XXX
+ SG_ Month : 24|8@1+ (1,0) [1|12] "months" Vector__XXX
+ SG_ Hours : 16|8@1+ (1,0) [0|23] "h" Vector__XXX
+ SG_ Minutes : 8|8@1+ (1,0) [0|59] "min" Vector__XXX
+ SG_ Seconds : 0|8@1+ (0.25,0) [0|59.75] "s" Vector__XXX
+
+BO_ 2566832622 VDHR: 8 CGW
+ SG_ HighResolutionTripDistance : 32|32@1+ (5,0) [-419430405|0] "m" Vector__XXX
+ SG_ HghRsolutionTotalVehicleDistance : 0|32@1+ (5,0) [-419430405|0] "m" Vector__XXX
+
+
+
+EV_ BNK2_HasMessage: 0 [0|1] "" 0 1 DUMMY_NODE_VECTOR0 Vector__XXX;
+
+EV_ BNK2_HasFaults: 0 [0|1] "" 0 2 DUMMY_NODE_VECTOR0 Vector__XXX;
+
+EV_ BNK1_HasMessage: 0 [0|1] "" 0 3 DUMMY_NODE_VECTOR0 Vector__XXX;
+
+EV_ BNK1_HasFaults: 0 [0|1] "" 0 4 DUMMY_NODE_VECTOR0 Vector__XXX;
+
+CM_ BO_ 2552637427 "Data4";
+CM_ SG_ 2552637427 B2V_CurrCT3 "Current sersor CT3";
+CM_ SG_ 2552637427 B2V_CurrCT2 "Current sersor CT2";
+CM_ SG_ 2552637427 B2V_HVB "HVB";
+CM_ BO_ 2417371123 "Max And Min Cell Temp";
+CM_ SG_ 2417371123 B2V_MinCellT "Minimum Cell Temperature";
+CM_ SG_ 2417371123 B2V_MaxCellT "Maximum Cell Temperature";
+CM_ BO_ 2417108979 "Max And Min Cell Volt";
+CM_ SG_ 2417108979 B2V_MinCellV "Minimum Cell Voltage";
+CM_ SG_ 2417108979 B2V_MaxCellV "Maximum Cell Voltage";
+CM_ BO_ 2348820467 "Data5";
+CM_ SG_ 2348820467 B2V_stringI3 "string 3 Current CT5";
+CM_ SG_ 2348820467 B2V_stringI2 "string 2 Current CT4";
+CM_ BO_ 2552375283 "Data3";
+CM_ SG_ 2552375283 B2V_CurrCT1 "Current sersor CT1";
+CM_ SG_ 2552375283 B2V_TotalI "Total Current";
+CM_ BO_ 2552309747 "Data2";
+CM_ SG_ 2552309747 B2V_SOH "SOH";
+CM_ SG_ 2566856929 UnsuccessSessionsGeneral "���� 15 (���� 30, 31) � ����� �������";
+CM_ BO_ 2566842094 "Time/Date";
+CM_ SG_ 2566842094 LocalHourOffset "The hour component of the offset between the UTC (Universal Time Coordinate) time and date and a local time zone time and date.  This is the number of hours to add to UTC, a.k.a. GMT, time and date to convert to the time and date in the local time ...";
+CM_ SG_ 2566842094 LocalMinuteOffset "The minute component of the offset between the UTC time and date and a local time zone time and date.  This is the number of minutes to add to UTC (Universal Time Coordinate) time and date to convert to the time and date in the local time zone  ...";
+CM_ SG_ 2566842094 Year "The year component of the current calendar date.  This should be reported as the year component of the current date at UTC (Universal Time Coordinate), a.k.a. GMT; however, it may be reported as the year component of the current date at a local time ...";
+CM_ SG_ 2566842094 Day "The day component of the current calendar date.  This should be reported as the day component of the current date at UTC (Universal Time Coordinate), a.k.a. GMT; however, it may be reported as the day component of the current date at a local time ...";
+CM_ SG_ 2566842094 Month "The month component of the current calendar date.  This should be reported as the month component of the current date at UTC (Universal Time Coordinate), a.k.a. GMT; however, it may be reported as the month component of the current date at a local ...";
+CM_ SG_ 2566842094 Hours "The hour component of the current time of day.  This should be reported as the hour component of the current time at UTC (Universal Time Coordinate), a.k.a. GMT; however, it may be reported as the hour component of the current time at a local time ...";
+CM_ SG_ 2566842094 Minutes "The minutes component of the current time of day.  This should be reported as the minutes component of the current time at UTC (Universal Time Coordinate), a.k.a. GMT; however, it may be reported as the minutes component of the current time at a ...";
+CM_ SG_ 2566842094 Seconds "The seconds component of the current time of day.  This should be reported as the seconds component of the current time at UTC (Universal Time Coordinate), a.k.a. GMT; however, it may be reported as the seconds component of the current time at a ...";
+CM_ BO_ 2566832622 "High Resolution Vehicle Distance";
+CM_ SG_ 2566832622 HighResolutionTripDistance "Distance traveled during all or part of a journey.
+
+NOTE - See SPN 244 for alternate resolution.";
+CM_ SG_ 2566832622 HghRsolutionTotalVehicleDistance "Accumulated distance traveled by the vehicle during its operation.
+
+NOTE - See SPN 245 for alternate resolution.";
+BA_DEF_ BU_  "Autor" STRING ;
+BA_DEF_ BU_  "Datum" STRING ;
+BA_DEF_ BU_  "Version" STRING ;
+BA_DEF_ BU_  "Abteilung" STRING ;
+BA_DEF_ BU_  "Status" ENUM  "in Arbeit","freigegeben";
+BA_DEF_ BU_  "Serie_Planung" STRING ;
+BA_DEF_ BU_  "Abhaengigkeiten" STRING ;
+BA_DEF_ BU_  "Sachnummer" STRING ;
+BA_DEF_ SG_  "DDI" INT 0 65535;
+BA_DEF_ BO_  "SingleFrame" INT 0 1;
+BA_DEF_ BU_  "ISO11783IOPFilename" STRING ;
+BA_DEF_ BU_  "ISO11783IOPVersion" ENUM  "0","1","2","3","4";
+BA_DEF_ BU_  "ISO11783PDDFilename" STRING ;
+BA_DEF_ BU_  "ISO11783PDDVersion" ENUM  "0","1","2","3","4";
+BA_DEF_ SG_  "Description_Signal" STRING ;
+BA_DEF_ SG_  "erled" ENUM  "ja","nein";
+BA_DEF_ SG_  "standardSig" ENUM  "proprietaer","J1939","teil_J1939","ISO11992_2","ISO11992_3","ISO11992_4","ISO15765","ISO15031","ISO16844","ISO14229","ISO14230";
+BA_DEF_ SG_  "Signalnummer" STRING ;
+BA_DEF_ SG_  "Signalunterstuetzung" STRING ;
+BA_DEF_ SG_  "LinInitValue" INT 0 65535;
+BA_DEF_ SG_  "Gateway_ID" INT 0 0;
+BA_DEF_ BO_  "Description_Botschaft" STRING ;
+BA_DEF_ BO_  "erledigt" ENUM  "ja","nein";
+BA_DEF_ BO_  "standardBot" ENUM  "proprietaer","J1939","teil_J1939","ISO11992_2","ISO11992_3","ISO11992_4","ISO15765","ISO15031","ISO16844","ISO14229","vector_leerstring";
+BA_DEF_ BO_  "Botschaftsnummer" STRING ;
+BA_DEF_ BO_  "NeueAttrDef_1" INT 0 0;
+BA_DEF_ BO_  "LinDiagMasterRequest" ENUM  "No","Yes";
+BA_DEF_ BO_  "LinDiagSlaveResponse" ENUM  "No","Yes";
+BA_DEF_ BO_  "LinScheduleTable0_0" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_1" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_2" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_3" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_4" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_5" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_6" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_7" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_8" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_9" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_10" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_11" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_12" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_13" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_14" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_15" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_16" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_17" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_18" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_19" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_20" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_21" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_22" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_23" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_24" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_25" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_26" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_27" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_28" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_29" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_30" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_31" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_32" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_33" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_34" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_35" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_36" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_37" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_38" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_39" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_40" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_41" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_42" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_43" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_44" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_45" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_46" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_47" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_48" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_49" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_50" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_51" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_52" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_53" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_54" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_55" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_56" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_57" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_58" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_59" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_60" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_61" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_62" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_63" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_64" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_65" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_66" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_67" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_68" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_69" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_70" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_71" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_72" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_73" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_74" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable0_75" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable1_0" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable1_1" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable1_2" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable1_3" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable1_4" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable1_5" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable1_6" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable1_7" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_0" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_1" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_2" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_3" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_4" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_5" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_6" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_7" FLOAT -1 100000;
+BA_DEF_ BO_  "LinScheduleTable2_8" FLOAT -1 100000;
+BA_DEF_ BO_  "DiagConnection" INT 0 65535;
+BA_DEF_ BO_  "DiagState" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagResponse" ENUM  "No","Yes";
+BA_DEF_ BO_  "DiagRequest" ENUM  "No","Yes";
+BA_DEF_ BO_  "NmAsrMessage" ENUM  "no","yes";
+BA_DEF_ BU_  "NmAsrNodeIdentifier" INT 0 255;
+BA_DEF_ BU_  "NmAsrNode" ENUM  "no","yes";
+BA_DEF_ BU_  "NmAsrCanMsgReducedTime" INT 0 65535;
+BA_DEF_ BU_  "NmAsrCanMsgCycleOffset" INT 0 65535;
+BA_DEF_  "Baudrate" INT 0 10000000;
+BA_DEF_  "NmType" STRING ;
+BA_DEF_  "NmAsrWaitBusSleepTime" INT 0 65535;
+BA_DEF_  "NmAsrTimeoutTime" INT 0 65535;
+BA_DEF_  "NmAsrRepeatMessageTime" INT 0 65535;
+BA_DEF_  "NmAsrMessageCount" INT 0 256;
+BA_DEF_  "NmAsrCanMsgCycleTime" INT 0 65535;
+BA_DEF_  "NmAsrBaseAddress" HEX 0 536870911;
+BA_DEF_  "SAE_J1939_71_SpecVersion" STRING ;
+BA_DEF_  "SAE_J1939_73_SpecVersion" STRING ;
+BA_DEF_  "SAE_J1939_21_SpecVersion" STRING ;
+BA_DEF_  "SAE_J1939_75_SpecVersion" STRING ;
+BA_DEF_  "DatabaseVersion" STRING ;
+BA_DEF_  "SAE_J1939_81_SpecVersion" STRING ;
+BA_DEF_  "SAE_J1939_DA_SpecVersion" STRING ;
+BA_DEF_ BO_  "TpJ1939VarDlc" ENUM  "No","Yes";
+BA_DEF_ SG_  "SigType" ENUM  "Default","Range","RangeSigned","ASCII","Discrete","Control","ReferencePGN","DTC","StringDelimiter","StringLength","StringLengthControl","MessageCounter","MessageChecksum";
+BA_DEF_ SG_  "GenSigEVName" STRING ;
+BA_DEF_ SG_  "GenSigILSupport" ENUM  "No","Yes";
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cyclic","OnWrite","OnWriteWithRepetition","OnChange","OnChangeWithRepetition","IfActive","IfActiveWithRepetition","NoSigSendType";
+BA_DEF_ BO_  "GenMsgFastOnStart" INT 0 100000;
+BA_DEF_ SG_  "GenSigInactiveValue" INT 0 0;
+BA_DEF_ BO_  "GenMsgCycleTimeFast" INT 0 3600000;
+BA_DEF_ BO_  "GenMsgNrOfRepetition" INT 0 1000000;
+BA_DEF_ SG_  "GenSigStartValue" INT 0 2147483647;
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 1000;
+BA_DEF_ BO_  "GenMsgILSupport" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgStartDelayTime" INT 0 100000;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "NmJ1939SystemInstance" INT 0 15;
+BA_DEF_ BU_  "NmJ1939System" INT 0 127;
+BA_DEF_ BU_  "NmJ1939ManufacturerCode" INT 0 2047;
+BA_DEF_ BU_  "NmJ1939IndustryGroup" INT 0 7;
+BA_DEF_ BU_  "NmJ1939IdentityNumber" INT 0 2097151;
+BA_DEF_ BU_  "NmJ1939FunctionInstance" INT 0 7;
+BA_DEF_ BU_  "NmJ1939Function" INT 0 255;
+BA_DEF_ BU_  "NmJ1939ECUInstance" INT 0 3;
+BA_DEF_ BU_  "NmJ1939AAC" INT 0 1;
+BA_DEF_ BU_  "NmStationAddress" INT 0 255;
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "cyclic","NotUsed","IfActive","NotUsed","NotUsed","NotUsed","NotUsed","NotUsed","noMsgSendType";
+BA_DEF_ BO_  "GenMsgRequestable" INT 0 1;
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 3600000;
+BA_DEF_ SG_  "SPN" INT 0 524287;
+BA_DEF_  "DBName" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","J1939PG";
+BA_DEF_DEF_  "Autor" "MSVLab";
+BA_DEF_DEF_  "Datum" "";
+BA_DEF_DEF_  "Version" "1.0";
+BA_DEF_DEF_  "Abteilung" "TSEE";
+BA_DEF_DEF_  "Status" "in Arbeit";
+BA_DEF_DEF_  "Serie_Planung" "";
+BA_DEF_DEF_  "Abhaengigkeiten" "";
+BA_DEF_DEF_  "Sachnummer" "";
+BA_DEF_DEF_  "DDI" 0;
+BA_DEF_DEF_  "SingleFrame" 1;
+BA_DEF_DEF_  "ISO11783IOPFilename" "";
+BA_DEF_DEF_  "ISO11783IOPVersion" "3";
+BA_DEF_DEF_  "ISO11783PDDFilename" "";
+BA_DEF_DEF_  "ISO11783PDDVersion" "3";
+BA_DEF_DEF_  "Description_Signal" "";
+BA_DEF_DEF_  "erled" "nein";
+BA_DEF_DEF_  "standardSig" "proprietaer";
+BA_DEF_DEF_  "Signalnummer" "";
+BA_DEF_DEF_  "Signalunterstuetzung" "unterstuetzt";
+BA_DEF_DEF_  "LinInitValue" 0;
+BA_DEF_DEF_  "Gateway_ID" 0;
+BA_DEF_DEF_  "Description_Botschaft" "";
+BA_DEF_DEF_  "erledigt" "nein";
+BA_DEF_DEF_  "standardBot" "proprietaer";
+BA_DEF_DEF_  "Botschaftsnummer" "";
+BA_DEF_DEF_  "NeueAttrDef_1" 0;
+BA_DEF_DEF_  "LinDiagMasterRequest" "No";
+BA_DEF_DEF_  "LinDiagSlaveResponse" "No";
+BA_DEF_DEF_  "LinScheduleTable0_0" -1;
+BA_DEF_DEF_  "LinScheduleTable0_1" -1;
+BA_DEF_DEF_  "LinScheduleTable0_2" -1;
+BA_DEF_DEF_  "LinScheduleTable0_3" -1;
+BA_DEF_DEF_  "LinScheduleTable0_4" -1;
+BA_DEF_DEF_  "LinScheduleTable0_5" -1;
+BA_DEF_DEF_  "LinScheduleTable0_6" -1;
+BA_DEF_DEF_  "LinScheduleTable0_7" -1;
+BA_DEF_DEF_  "LinScheduleTable0_8" -1;
+BA_DEF_DEF_  "LinScheduleTable0_9" -1;
+BA_DEF_DEF_  "LinScheduleTable0_10" -1;
+BA_DEF_DEF_  "LinScheduleTable0_11" -1;
+BA_DEF_DEF_  "LinScheduleTable0_12" -1;
+BA_DEF_DEF_  "LinScheduleTable0_13" -1;
+BA_DEF_DEF_  "LinScheduleTable0_14" -1;
+BA_DEF_DEF_  "LinScheduleTable0_15" -1;
+BA_DEF_DEF_  "LinScheduleTable0_16" -1;
+BA_DEF_DEF_  "LinScheduleTable0_17" -1;
+BA_DEF_DEF_  "LinScheduleTable0_18" -1;
+BA_DEF_DEF_  "LinScheduleTable0_19" -1;
+BA_DEF_DEF_  "LinScheduleTable0_20" -1;
+BA_DEF_DEF_  "LinScheduleTable0_21" -1;
+BA_DEF_DEF_  "LinScheduleTable0_22" -1;
+BA_DEF_DEF_  "LinScheduleTable0_23" -1;
+BA_DEF_DEF_  "LinScheduleTable0_24" -1;
+BA_DEF_DEF_  "LinScheduleTable0_25" -1;
+BA_DEF_DEF_  "LinScheduleTable0_26" -1;
+BA_DEF_DEF_  "LinScheduleTable0_27" -1;
+BA_DEF_DEF_  "LinScheduleTable0_28" -1;
+BA_DEF_DEF_  "LinScheduleTable0_29" -1;
+BA_DEF_DEF_  "LinScheduleTable0_30" -1;
+BA_DEF_DEF_  "LinScheduleTable0_31" -1;
+BA_DEF_DEF_  "LinScheduleTable0_32" -1;
+BA_DEF_DEF_  "LinScheduleTable0_33" -1;
+BA_DEF_DEF_  "LinScheduleTable0_34" -1;
+BA_DEF_DEF_  "LinScheduleTable0_35" -1;
+BA_DEF_DEF_  "LinScheduleTable0_36" -1;
+BA_DEF_DEF_  "LinScheduleTable0_37" -1;
+BA_DEF_DEF_  "LinScheduleTable0_38" -1;
+BA_DEF_DEF_  "LinScheduleTable0_39" -1;
+BA_DEF_DEF_  "LinScheduleTable0_40" -1;
+BA_DEF_DEF_  "LinScheduleTable0_41" -1;
+BA_DEF_DEF_  "LinScheduleTable0_42" -1;
+BA_DEF_DEF_  "LinScheduleTable0_43" -1;
+BA_DEF_DEF_  "LinScheduleTable0_44" -1;
+BA_DEF_DEF_  "LinScheduleTable0_45" -1;
+BA_DEF_DEF_  "LinScheduleTable0_46" -1;
+BA_DEF_DEF_  "LinScheduleTable0_47" -1;
+BA_DEF_DEF_  "LinScheduleTable0_48" -1;
+BA_DEF_DEF_  "LinScheduleTable0_49" -1;
+BA_DEF_DEF_  "LinScheduleTable0_50" -1;
+BA_DEF_DEF_  "LinScheduleTable0_51" -1;
+BA_DEF_DEF_  "LinScheduleTable0_52" -1;
+BA_DEF_DEF_  "LinScheduleTable0_53" -1;
+BA_DEF_DEF_  "LinScheduleTable0_54" -1;
+BA_DEF_DEF_  "LinScheduleTable0_55" -1;
+BA_DEF_DEF_  "LinScheduleTable0_56" -1;
+BA_DEF_DEF_  "LinScheduleTable0_57" -1;
+BA_DEF_DEF_  "LinScheduleTable0_58" -1;
+BA_DEF_DEF_  "LinScheduleTable0_59" -1;
+BA_DEF_DEF_  "LinScheduleTable0_60" -1;
+BA_DEF_DEF_  "LinScheduleTable0_61" -1;
+BA_DEF_DEF_  "LinScheduleTable0_62" -1;
+BA_DEF_DEF_  "LinScheduleTable0_63" -1;
+BA_DEF_DEF_  "LinScheduleTable0_64" -1;
+BA_DEF_DEF_  "LinScheduleTable0_65" -1;
+BA_DEF_DEF_  "LinScheduleTable0_66" -1;
+BA_DEF_DEF_  "LinScheduleTable0_67" -1;
+BA_DEF_DEF_  "LinScheduleTable0_68" -1;
+BA_DEF_DEF_  "LinScheduleTable0_69" -1;
+BA_DEF_DEF_  "LinScheduleTable0_70" -1;
+BA_DEF_DEF_  "LinScheduleTable0_71" -1;
+BA_DEF_DEF_  "LinScheduleTable0_72" -1;
+BA_DEF_DEF_  "LinScheduleTable0_73" -1;
+BA_DEF_DEF_  "LinScheduleTable0_74" -1;
+BA_DEF_DEF_  "LinScheduleTable0_75" -1;
+BA_DEF_DEF_  "LinScheduleTable1_0" -1;
+BA_DEF_DEF_  "LinScheduleTable1_1" -1;
+BA_DEF_DEF_  "LinScheduleTable1_2" -1;
+BA_DEF_DEF_  "LinScheduleTable1_3" -1;
+BA_DEF_DEF_  "LinScheduleTable1_4" -1;
+BA_DEF_DEF_  "LinScheduleTable1_5" -1;
+BA_DEF_DEF_  "LinScheduleTable1_6" -1;
+BA_DEF_DEF_  "LinScheduleTable1_7" -1;
+BA_DEF_DEF_  "LinScheduleTable2_0" -1;
+BA_DEF_DEF_  "LinScheduleTable2_1" -1;
+BA_DEF_DEF_  "LinScheduleTable2_2" -1;
+BA_DEF_DEF_  "LinScheduleTable2_3" -1;
+BA_DEF_DEF_  "LinScheduleTable2_4" -1;
+BA_DEF_DEF_  "LinScheduleTable2_5" -1;
+BA_DEF_DEF_  "LinScheduleTable2_6" -1;
+BA_DEF_DEF_  "LinScheduleTable2_7" -1;
+BA_DEF_DEF_  "LinScheduleTable2_8" -1;
+BA_DEF_DEF_  "DiagConnection" 0;
+BA_DEF_DEF_  "DiagState" "No";
+BA_DEF_DEF_  "DiagResponse" "No";
+BA_DEF_DEF_  "DiagRequest" "No";
+BA_DEF_DEF_  "NmAsrMessage" "no";
+BA_DEF_DEF_  "NmAsrNodeIdentifier" 0;
+BA_DEF_DEF_  "NmAsrNode" "no";
+BA_DEF_DEF_  "NmAsrCanMsgReducedTime" 0;
+BA_DEF_DEF_  "NmAsrCanMsgCycleOffset" 0;
+BA_DEF_DEF_  "Baudrate" 0;
+BA_DEF_DEF_  "NmType" "";
+BA_DEF_DEF_  "NmAsrWaitBusSleepTime" 0;
+BA_DEF_DEF_  "NmAsrTimeoutTime" 0;
+BA_DEF_DEF_  "NmAsrRepeatMessageTime" 0;
+BA_DEF_DEF_  "NmAsrMessageCount" 0;
+BA_DEF_DEF_  "NmAsrCanMsgCycleTime" 0;
+BA_DEF_DEF_  "NmAsrBaseAddress" 0;
+BA_DEF_DEF_  "SAE_J1939_71_SpecVersion" "";
+BA_DEF_DEF_  "SAE_J1939_73_SpecVersion" "";
+BA_DEF_DEF_  "SAE_J1939_21_SpecVersion" "";
+BA_DEF_DEF_  "SAE_J1939_75_SpecVersion" "";
+BA_DEF_DEF_  "DatabaseVersion" "";
+BA_DEF_DEF_  "SAE_J1939_81_SpecVersion" "";
+BA_DEF_DEF_  "SAE_J1939_DA_SpecVersion" "";
+BA_DEF_DEF_  "TpJ1939VarDlc" "No";
+BA_DEF_DEF_  "SigType" "Default";
+BA_DEF_DEF_  "GenSigEVName" "Env@Nodename_@Signame";
+BA_DEF_DEF_  "GenSigILSupport" "Yes";
+BA_DEF_DEF_  "GenSigSendType" "NoSigSendType";
+BA_DEF_DEF_  "GenMsgFastOnStart" 0;
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenMsgCycleTimeFast" 0;
+BA_DEF_DEF_  "GenMsgNrOfRepetition" 0;
+BA_DEF_DEF_  "GenSigStartValue" 0;
+BA_DEF_DEF_  "GenMsgDelayTime" 0;
+BA_DEF_DEF_  "GenMsgILSupport" "Yes";
+BA_DEF_DEF_  "GenMsgStartDelayTime" 0;
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "NmJ1939SystemInstance" 0;
+BA_DEF_DEF_  "NmJ1939System" 0;
+BA_DEF_DEF_  "NmJ1939ManufacturerCode" 0;
+BA_DEF_DEF_  "NmJ1939IndustryGroup" 0;
+BA_DEF_DEF_  "NmJ1939IdentityNumber" 0;
+BA_DEF_DEF_  "NmJ1939FunctionInstance" 0;
+BA_DEF_DEF_  "NmJ1939Function" 0;
+BA_DEF_DEF_  "NmJ1939ECUInstance" 0;
+BA_DEF_DEF_  "NmJ1939AAC" 0;
+BA_DEF_DEF_  "NmStationAddress" 254;
+BA_DEF_DEF_  "GenMsgSendType" "noMsgSendType";
+BA_DEF_DEF_  "GenMsgRequestable" 1;
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "SPN" 0;
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "BusType" "CAN";
+BA_DEF_DEF_  "ProtocolType" "J1939";
+BA_DEF_DEF_  "VFrameFormat" "J1939PG";
+BA_ "DBName" "HV0_full";
+BA_ "NmStationAddress" BU_ BMU 243;
+BA_ "NmStationAddress" BU_ CGW 30;
+BA_ "NmStationAddress" BU_ VCU 39;
+BA_ "VFrameFormat" BO_ 2552637427 1;
+BA_ "GenMsgCycleTime" BO_ 2552637427 100;
+BA_ "GenMsgSendType" BO_ 2552637427 0;
+BA_ "GenMsgCycleTimeFast" BO_ 2552637427 0;
+BA_ "VFrameFormat" BO_ 2417371123 1;
+BA_ "GenMsgCycleTime" BO_ 2417371123 1000;
+BA_ "GenMsgSendType" BO_ 2417371123 0;
+BA_ "GenMsgCycleTimeFast" BO_ 2417371123 0;
+BA_ "VFrameFormat" BO_ 2417108979 1;
+BA_ "GenMsgCycleTime" BO_ 2417108979 1000;
+BA_ "GenMsgSendType" BO_ 2417108979 0;
+BA_ "GenMsgCycleTimeFast" BO_ 2417108979 0;
+BA_ "VFrameFormat" BO_ 2348820467 1;
+BA_ "GenMsgCycleTime" BO_ 2348820467 100;
+BA_ "GenMsgSendType" BO_ 2348820467 0;
+BA_ "GenMsgCycleTimeFast" BO_ 2348820467 0;
+BA_ "VFrameFormat" BO_ 2552375283 1;
+BA_ "GenMsgCycleTime" BO_ 2552375283 100;
+BA_ "GenMsgSendType" BO_ 2552375283 0;
+BA_ "GenMsgCycleTimeFast" BO_ 2552375283 0;
+BA_ "VFrameFormat" BO_ 2552309747 1;
+BA_ "GenMsgCycleTime" BO_ 2552309747 100;
+BA_ "GenMsgSendType" BO_ 2552309747 0;
+BA_ "GenMsgCycleTimeFast" BO_ 2552309747 0;
+BA_ "VFrameFormat" BO_ 2566857185 1;
+BA_ "VFrameFormat" BO_ 2566855137 1;
+BA_ "VFrameFormat" BO_ 2566856929 1;
+BA_ "VFrameFormat" BO_ 2566842094 1;
+BA_ "GenMsgCycleTime" BO_ 2566842094 1000;
+BA_ "GenMsgSendType" BO_ 2566842094 0;
+BA_ "VFrameFormat" BO_ 2566832622 1;
+BA_ "GenMsgCycleTime" BO_ 2566832622 1000;
+BA_ "GenMsgSendType" BO_ 2566832622 0;
+BA_ "GenSigStartValue" SG_ 2552637427 B2V_CurrCT3 32000;
+BA_ "GenSigStartValue" SG_ 2552637427 B2V_CurrCT2 32000;
+BA_ "GenSigStartValue" SG_ 2417371123 B2V_MinCellT 40;
+BA_ "GenSigStartValue" SG_ 2417371123 B2V_MaxCellT 40;
+BA_ "GenSigStartValue" SG_ 2348820467 B2V_stringI3 2000;
+BA_ "GenSigStartValue" SG_ 2348820467 B2V_stringI2 2000;
+BA_ "GenSigStartValue" SG_ 2552375283 B2V_CurrCT1 32000;
+BA_ "GenSigStartValue" SG_ 2552375283 B2V_TotalI 32000;
+BA_ "SPN" SG_ 2566842094 LocalHourOffset 1602;
+BA_ "GenSigStartValue" SG_ 2566842094 LocalHourOffset 102;
+BA_ "SigType" SG_ 2566842094 LocalHourOffset 1;
+BA_ "SPN" SG_ 2566842094 LocalMinuteOffset 1601;
+BA_ "GenSigStartValue" SG_ 2566842094 LocalMinuteOffset 66;
+BA_ "SigType" SG_ 2566842094 LocalMinuteOffset 1;
+BA_ "SPN" SG_ 2566842094 Year 964;
+BA_ "SigType" SG_ 2566842094 Year 1;
+BA_ "SPN" SG_ 2566842094 Day 962;
+BA_ "GenSigStartValue" SG_ 2566842094 Day 1;
+BA_ "SigType" SG_ 2566842094 Day 1;
+BA_ "SPN" SG_ 2566842094 Month 963;
+BA_ "GenSigStartValue" SG_ 2566842094 Month 1;
+BA_ "SigType" SG_ 2566842094 Month 1;
+BA_ "SPN" SG_ 2566842094 Hours 961;
+BA_ "SigType" SG_ 2566842094 Hours 1;
+BA_ "SPN" SG_ 2566842094 Minutes 960;
+BA_ "SigType" SG_ 2566842094 Minutes 1;
+BA_ "SPN" SG_ 2566842094 Seconds 959;
+BA_ "SigType" SG_ 2566842094 Seconds 1;
+BA_ "SigType" SG_ 2566832622 HighResolutionTripDistance 1;
+BA_ "SPN" SG_ 2566832622 HighResolutionTripDistance 918;
+BA_ "SigType" SG_ 2566832622 HghRsolutionTotalVehicleDistance 1;
+BA_ "SPN" SG_ 2566832622 HghRsolutionTotalVehicleDistance 917;
+VAL_ 2552637427 B2V_CurrCT3 65535 "Signal Invalid" ;
+VAL_ 2552637427 B2V_CurrCT2 65535 "Signal Invalid" ;
+VAL_ 2348820467 B2V_stringI3 4095 "Signal Invalid" ;
+VAL_ 2348820467 B2V_stringI2 4095 "Signal Invalid" ;
+VAL_ 2552375283 B2V_CurrCT1 65535 "Signal Invalid" ;
+VAL_ 2566856929 UnsuccessSessionsGeneral 3 "not available" 2 "error" 1 "active" 0 "not active" ;
+
