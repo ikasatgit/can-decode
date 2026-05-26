@@ -14,4 +14,4 @@ datasources:
       username: default
       defaultDatabase: default
     secureJsonData:
-      password: "123"
+      password: "${CLICKHOUSE_PASSWORD}"
